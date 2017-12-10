@@ -6,7 +6,7 @@ I did test file and it seems like everything works fine. I was trying to run our
 
 Ken, please take a look at attached files there's 2 folders 1 with my vcf database (you can open it with exel) original vcf here: 
 
-[Attached File](files/report.zip)
+[Attached File](files/report.tar.gz)
 
 ftp://ftp-trace.ncbi.nih.gov/1000genomes/ftp/release/20110521/ALL.wgs.phase1_release_v3.20101123.snps_indels_sv.sites.vcf.gz
 
