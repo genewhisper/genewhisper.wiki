@@ -1,5 +1,5 @@
-Table 5 Rules for combining criteria to classify sequence variants
-====================================================================
+Rules for combining criteria to classify sequence variants
+===========================================================
 
 - Pathogenic
   - (i) 1 Very strong (PVS1) AND
@@ -23,7 +23,8 @@ Table 5 Rules for combining criteria to classify sequence variants
   - (i) 1 Stand-alone (BA1) OR
   - (ii) ≥2 Strong (BS1–BS4)
 - Likely benign
-  - (i) 1 Strong (BS1–BS4) and 1 supporting (BP1– BP7) OR
+
+- (i) 1 Strong (BS1–BS4) and 1 supporting (BP1– BP7) OR
   - (ii) ≥2 Supporting (BP1–BP7)
 - Uncertain significance
   - (i) Other criteria shown above are not met OR
